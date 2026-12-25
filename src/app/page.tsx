@@ -262,4 +262,4 @@ export default function HomePage() {
     <div className="min-h-screen flex flex-col">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-[#F8FAFC]/80 dark:bg-[#0B1120]/80 backdrop-blur-md">
         <div className="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
-          <a href="#" className="flex items-center gap-2.5 group">
+          <a href="#" className="flex items-center gap-3 group">
