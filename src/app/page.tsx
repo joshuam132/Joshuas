@@ -1,14 +1,159 @@
-import Script from 'next/script';
+'use client';
 
-const markup = "<a class=\"skip\" href=\"#main\" data-k=\"skip\"></a><div id=\"bar\"></div>\n<header class=\"nav\"><div class=\"in\">\n<a class=\"logo\" href=\"#about\" aria-label=\"Joshua Mutinda\"><i>JM</i><span>Joshua Mutinda</span></a>\n<button class=\"ib\" id=\"mb\" aria-label=\"Menu\" aria-expanded=\"false\">☰</button>\n<nav class=\"links\" id=\"lk\" aria-label=\"Main\"><a href=\"#about\" class=\"on\" data-k=\"n_home\"></a><a href=\"#bio\" data-k=\"n_about\"></a><a href=\"#experience\" data-k=\"n_exp\"></a><a href=\"#skills\" data-k=\"n_skills\"></a><a href=\"#achievements\" data-k=\"n_awards\"></a><a href=\"#education\" data-k=\"n_edu\"></a><a href=\"#contact\" data-k=\"n_contact\"></a></nav>\n<select class=\"sel\" id=\"lang\" aria-label=\"Language\"><option value=\"en\">English</option><option value=\"sw\">Kiswahili</option><option value=\"es\">Español</option><option value=\"de\">Deutsch</option></select>\n<button class=\"ib\" id=\"th\" aria-label=\"Theme\">🌓</button></div></header>\n<main class=\"w\" id=\"main\">\n<noscript><p style=\"padding:20px\">Please enable JavaScript to view this page. Email: joshuamutinda132@gmail.com</p></noscript>\n<div class=\"hero\" id=\"about\">\n<div><p class=\"hi\" data-k=\"hello\"></p><h1>Joshua Mutinda</h1>\n<div class=\"type\"><span id=\"ty\"></span><i></i></div>\n<p class=\"lead\" data-k=\"lead\"></p>\n<div class=\"btns\">\n<a class=\"b\" id=\"cv\" href=\"Joshua_Mutinda_CV.pdf\" target=\"_blank\" rel=\"noopener\" download=\"Joshua_Mutinda_CV.pdf\" data-k=\"b_cv\"></a>\n<a class=\"b o\" id=\"mail\" href=\"mailto:joshuamutinda132@gmail.com?subject=Hello%20Joshua\" data-k=\"b_mail\"></a>\n<a class=\"b o\" href=\"https://www.linkedin.com/in/joshua-mutinda-215a92262/\" target=\"_blank\" rel=\"noopener\">in LinkedIn</a>\n<a class=\"b o\" href=\"https://www.instagram.com/joshua_.mutinda/\" target=\"_blank\" rel=\"noopener\">📸 Instagram</a></div>\n<div id=\"msg\" role=\"status\"></div></div>\n<aside class=\"pf\"><div class=\"av\" id=\"av\">JM</div><h3>Joshua Mutinda</h3><p data-k=\"card_sub\"></p>\n<ul class=\"facts\"><li><b data-k=\"f_degree\"></b><span data-k=\"v_degree\"></span></li><li><b data-k=\"f_exch\"></b><span data-k=\"v_exch\"></span></li><li><b data-k=\"f_prof\"></b><span data-k=\"v_prof\"></span></li><li><b data-k=\"f_focus\"></b><span data-k=\"v_focus\"></span></li><li><b data-k=\"f_lang\"></b><span data-k=\"v_lang\"></span></li></ul></aside></div>\n<div class=\"stats\">\n<div class=\"st\"><b data-n=\"20\" data-s=\"+\">0</b><span data-k=\"s_cert\"></span></div>\n<div class=\"st\"><b data-n=\"7\" data-s=\"\">0</b><span data-k=\"s_awards\"></span></div>\n<div class=\"st\"><b data-n=\"2\" data-s=\"\">0</b><span data-k=\"s_exch\"></span></div></div>\n\n<section id=\"bio\" class=\"rv\"><p class=\"eyebrow\" data-k=\"bio_eye\"></p><h2 data-k=\"bio_title\"></h2>\n<div class=\"bio c\"><p class=\"tagl\" data-k=\"tag\"></p><p data-k=\"bio1\"></p><p data-k=\"bio2\"></p><p data-k=\"bio3\"></p><p class=\"cl\" data-k=\"cl\"></p>\n<div class=\"row\"><a class=\"b\" href=\"https://www.linkedin.com/in/joshua-mutinda-215a92262/\" target=\"_blank\" rel=\"noopener\">in LinkedIn</a><a class=\"b o\" href=\"https://www.instagram.com/joshua_.mutinda/\" target=\"_blank\" rel=\"noopener\">📸 Instagram</a><a class=\"b o\" href=\"mailto:joshuamutinda132@gmail.com\" data-k=\"b_mail\"></a></div></div></section>\n\n<section id=\"experience\" class=\"rv\"><p class=\"eyebrow\" data-k=\"exp_eye\"></p><h2 data-k=\"exp_title\"></h2><p class=\"sub\" data-k=\"exp_sub\"></p><div id=\"xp\"></div></section>\n<section id=\"skills\" class=\"rv\"><p class=\"eyebrow\" data-k=\"sk_eye\"></p><h2 data-k=\"sk_title\"></h2><p class=\"sub\" data-k=\"sk_sub\"></p>\n<div class=\"sk2\"><div class=\"bars\" id=\"bars\"></div><div class=\"tags\" id=\"sktags\"></div></div></section>\n<section id=\"achievements\" class=\"rv\"><p class=\"eyebrow\" data-k=\"aw_eye\"></p><h2 data-k=\"aw_title\"></h2><p class=\"sub\" data-k=\"aw_sub\"></p><div class=\"g\" id=\"aw\"></div></section>\n<section id=\"education\" class=\"rv\"><p class=\"eyebrow\" data-k=\"ed_eye\"></p><h2 data-k=\"ed_title\"></h2><p class=\"sub\">&nbsp;</p><div class=\"g\" id=\"edu\"></div></section>\n<section id=\"contact\" class=\"rv\"><p class=\"eyebrow\" data-k=\"ct_eye\"></p><h2 data-k=\"ct_title\"></h2><p class=\"sub\" data-k=\"ct_sub\"></p>\n<div class=\"ct\"><div class=\"c\"><h3 data-k=\"ct_msg\"></h3>\n<label for=\"nm\" data-k=\"ct_name\"></label><input id=\"nm\" autocomplete=\"name\"><label for=\"sj\" data-k=\"ct_subj\"></label><input id=\"sj\"><label for=\"bd\" data-k=\"ct_body\"></label><textarea id=\"bd\" rows=\"4\"></textarea>\n<a class=\"b\" id=\"send\" href=\"mailto:joshuamutinda132@gmail.com\" data-k=\"ct_send\"></a></div>\n<div class=\"c\"><h3 data-k=\"ct_direct\"></h3><p style=\"margin-bottom:6px\">joshuamutinda132@gmail.com</p>\n<div class=\"row\"><button class=\"b o\" id=\"cp\" data-k=\"ct_copy\"></button><a class=\"b o\" href=\"https://www.linkedin.com/in/joshua-mutinda-215a92262/\" target=\"_blank\" rel=\"noopener\">in LinkedIn</a><a class=\"b o\" href=\"https://www.instagram.com/joshua_.mutinda/\" target=\"_blank\" rel=\"noopener\">📸 Instagram</a><a class=\"b\" href=\"Joshua_Mutinda_CV.pdf\" target=\"_blank\" rel=\"noopener\" download=\"Joshua_Mutinda_CV.pdf\" data-k=\"b_cv\"></a></div></div></div></section>\n<footer>© Joshua Mutinda · Nairobi, Kenya</footer></main>\n<button class=\"b ib\" id=\"top\" aria-label=\"Top\" style=\"padding:0;justify-content:center\">↑</button><div id=\"toast\" role=\"status\"></div>";
-const person = "{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Joshua Mutinda\",\"jobTitle\":\"Aspiring Financial Analyst\",\"email\":\"mailto:joshuamutinda132@gmail.com\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Nairobi\",\"addressCountry\":\"KE\"},\"alumniOf\":\"University of Nairobi\",\"sameAs\":[\"https://www.linkedin.com/in/joshua-mutinda-215a92262/\",\"https://www.instagram.com/joshua_.mutinda/\"]}";
+import { useEffect, useState } from 'react';
+import { Download, Instagram, Linkedin, Mail, Moon, Sun } from 'lucide-react';
+import LiveStatusWidget from '@/components/LiveStatusWidget';
+import content from './content.json';
+
+type Lang = keyof typeof content;
+const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const CV = `${base}/Joshua_Mutinda_Curriculum_Vitae.pdf`;
+const EMAIL = 'joshuamutinda132@gmail.com';
+const IDS = ['about', 'experience', 'skills', 'awards', 'education', 'contact'];
+
+const card = 'rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827]/60';
+const gold = 'text-[#B45309] dark:text-[#D4AF37]';
+const ink = 'text-[#0F172A] dark:text-white';
+const btn = `inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold border border-[#B45309]/40 dark:border-[#D4AF37]/40 ${ink} hover:bg-amber-500/10`;
+
+function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+  return (
+    <section id={id} className="scroll-mt-28 grid gap-6 md:grid-cols-[12rem_1fr] border-t border-slate-200 dark:border-slate-800 pt-10">
+      <h2 className={`text-xl font-bold ${ink}`}>{title}</h2>
+      <div className="min-w-0 space-y-4">{children}</div>
+    </section>
+  );
+}
 
 export default function HomePage() {
+  const [lang, setLang] = useState<Lang>('en');
+  const [dark, setDark] = useState(true);
+  const t = content[lang];
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', dark);
+    document.documentElement.lang = lang;
+  }, [dark, lang]);
+
+  const links = (
+    <div className="flex flex-wrap gap-3">
+      <a className={btn} href={`mailto:${EMAIL}`}><Mail className="w-4 h-4" />{t.email}</a>
+      <a className={btn} href={CV} download><Download className="w-4 h-4" />{t.cv}</a>
+      <a className={btn} href="https://www.linkedin.com/in/joshua-mutinda-215a92262/" target="_blank" rel="noopener noreferrer"><Linkedin className="w-4 h-4" />LinkedIn</a>
+      <a className={btn} href="https://www.instagram.com/joshua_.mutinda/" target="_blank" rel="noopener noreferrer"><Instagram className="w-4 h-4" />Instagram</a>
+    </div>
+  );
+
   return (
-    <>
-      <div dangerouslySetInnerHTML={{ __html: markup }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: person }} />
-      <Script src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/site.js`} strategy="afterInteractive" />
-    </>
+    <div className="min-h-screen">
+      <header className="sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-[#F8FAFC]/90 dark:bg-[#0B1120]/90 backdrop-blur-md">
+        <div className="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between gap-3">
+          <a href="#" className={`font-bold ${ink}`}>Joshua Mutinda</a>
+          <div className="flex items-center gap-2">
+            <select aria-label="Language" value={lang} onChange={(e) => setLang(e.target.value as Lang)} className={`${card} !rounded-lg text-xs px-2 py-2 dark:!bg-[#111827]`}>
+              <option value="en">English</option>
+              <option value="sw">Kiswahili</option>
+              <option value="es">Español</option>
+              <option value="de">Deutsch</option>
+            </select>
+            <button type="button" aria-label="Toggle theme" onClick={() => setDark(!dark)} className={`${card} !rounded-lg p-2 ${gold}`}>
+              {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
+          </div>
+        </div>
+        <nav className="max-w-5xl mx-auto px-5 pb-2 flex gap-5 overflow-x-auto whitespace-nowrap text-xs">
+          {t.nav.map((n, i) => <a key={n} href={`#${IDS[i]}`} className="hover:text-[#D4AF37]">{n}</a>)}
+        </nav>
+      </header>
+
+      <main className="max-w-5xl mx-auto px-5 py-10 space-y-14">
+        <section className="space-y-6">
+          <LiveStatusWidget />
+          <div className="flex flex-col-reverse gap-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="space-y-3 max-w-2xl">
+              <p className={`font-semibold ${gold}`}>{t.role}</p>
+              <h1 className={`text-3xl sm:text-5xl font-bold tracking-tight leading-tight ${ink}`}>{t.headline}</h1>
+              <p className="leading-relaxed">{t.lead}</p>
+            </div>
+            <img src={`${base}/photo.jpg`} alt="Joshua Mutinda" className="w-36 h-36 sm:w-56 sm:h-56 rounded-3xl object-cover border-2 border-[#D4AF37]" />
+          </div>
+          {links}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            {t.stats.map(([value, label]) => (
+              <div key={label} className={`${card} p-4`}>
+                <div className={`text-2xl font-bold ${gold}`}>{value}</div>
+                <div className="text-xs mt-1">{label}</div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <Section id="about" title={t.titles[0]}>
+          <p className={`text-lg font-medium ${gold}`}>{t.tagline}</p>
+          {t.bio.map((p) => <p key={p} className="leading-relaxed">{p}</p>)}
+          <dl className={`${card} p-5 space-y-3 text-sm`}>
+            {t.facts.map(([k, v]) => (
+              <div key={k}><dt className={`font-semibold ${ink}`}>{k}</dt><dd>{v}</dd></div>
+            ))}
+          </dl>
+        </Section>
+
+        <Section id="experience" title={t.titles[1]}>
+          {t.groups.map((g) => (
+            <div key={g.name} className="space-y-4">
+              <h3 className={`font-semibold ${gold}`}>{g.name}</h3>
+              <ol className="border-l border-[#D4AF37]/40 space-y-5">
+                {g.items.map((x) => (
+                  <li key={x.title + x.date} className="pl-4">
+                    <p className="text-xs">{x.date}</p>
+                    <h4 className={`font-semibold ${ink}`}>{x.title}</h4>
+                    <p className="text-sm">{x.text}</p>
+                    <details className="text-sm mt-1">
+                      <summary className={`cursor-pointer ${gold}`}>{t.details}</summary>
+                      <ul className="list-disc pl-5 mt-2 space-y-1">{x.points.map((p) => <li key={p}>{p}</li>)}</ul>
+                    </details>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
+        </Section>
+
+        <Section id="skills" title={t.titles[2]}>
+          <div className="grid gap-3 sm:grid-cols-3">
+            {t.skills.map((s) => (
+              <div key={s.title} className={`${card} p-4`}>
+                <h3 className={`font-semibold text-sm ${ink}`}>{s.title}</h3>
+                <p className="text-sm mt-1">{s.desc}</p>
+              </div>
+            ))}
+          </div>
+          <ul className="flex flex-wrap gap-2">
+            {t.tags.map((x) => <li key={x} className="text-xs rounded-full bg-amber-500/10 px-3 py-1.5">{x}</li>)}
+          </ul>
+        </Section>
+
+        {[{ id: 'awards', title: t.titles[3], list: t.awards }, { id: 'education', title: t.titles[4], list: t.education }].map((s) => (
+          <Section key={s.id} id={s.id} title={s.title}>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {s.list.map((x) => (
+                <div key={x.title} className={`${card} p-4`}>
+                  <p className={`text-xs ${gold}`}>{x.date}</p>
+                  <h3 className={`font-semibold ${ink}`}>{x.title}</h3>
+                  <p className="text-sm mt-1">{x.text}</p>
+                </div>
+              ))}
+            </div>
+          </Section>
+        ))}
+
+        <Section id="contact" title={t.titles[5]}>
+          <p>{t.contactSub}</p>
+          <p className={`font-semibold break-all ${ink}`}>{EMAIL}</p>
+          {links}
+        </Section>
+      </main>
+      <footer className="text-center text-xs py-8">© {new Date().getFullYear()} Joshua Mutinda · Nairobi, Kenya</footer>
+    </div>
   );
 }
