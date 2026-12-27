@@ -5,13 +5,13 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata: Metadata = {
-  title: 'Joshua Mutinda · Accounting & Finance Graduate',
+  title: 'Joshua Mutinda · Accounting & Finance Graduate (First Class Honours)',
   description:
     'Portfolio of Joshua Mutinda — Bachelor of Commerce (Accounting) graduate, CPA Post Advanced Level candidate based in Nairobi, Kenya.',
   openGraph: {
     title: 'Joshua Mutinda · Accounting & Finance Graduate',
     description:
-      'Accounting, reconciliations, reporting and Excel data analysis.',
+      'Accounting, Tech, reporting and Excel data analysis.',
     url: 'https://joshua-mutinda.vercel.app/',
     siteName: 'Joshua Mutinda',
     locale: 'en_US',
