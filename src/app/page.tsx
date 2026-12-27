@@ -46,6 +46,13 @@ function Section({ id, title, children }: { id: string; title: string; children:
   );
 }
 
+// CV order: newest first, judged by the end date in the English entry
+const endOf = (date = '') => {
+  if (/present/i.test(date)) return Infinity;
+  const found = date.match(/[A-Z][a-z]{2} \d{4}/g);
+  return found ? Date.parse(`1 ${found[found.length - 1]}`) : 0;
+};
+
 export default function HomePage() {
   const [lang, setLang] = useState<Lang>('en');
   const [dark, setDark] = useState(true);
@@ -134,7 +141,7 @@ export default function HomePage() {
             <div key={g.name} className="space-y-4">
               <h3 className={`font-semibold ${gold}`}>{g.name}</h3>
               <ol className="border-l border-[#D4AF37]/40 space-y-5">
-                {g.items.map((x, xi) => (
+                {g.items.map((x, xi) => ({ x, xi, end: endOf(content.en.groups[gi]?.items[xi]?.date) })).sort((a, b) => b.end - a.end).map(({ x, xi }) => (
                   <li key={x.title + x.date} className="pl-4">
                     <p className="text-xs">{x.date}</p>
                     <h4 className={`font-semibold ${ink}`}>{x.title}</h4>
