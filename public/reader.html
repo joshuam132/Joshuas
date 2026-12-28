@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Read paper · Joshua Mutinda</title>
+<style>
+body{margin:0;background:#0B1120;color:#94A3B8;font-family:system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+header{position:sticky;top:0;z-index:1;background:#0B1120;padding:14px 16px;display:flex;justify-content:space-between}
+a{color:#D4AF37;text-decoration:none;font-weight:600}
+main{max-width:800px;margin:0 auto;padding:0 8px 40px}
+img{display:block;width:100%;margin:0 0 10px;pointer-events:none;-webkit-touch-callout:none;min-height:40px}
+@media print{body{display:none}}
+</style></head><body>
+<header><a href="/publications">← Publications</a><span id="n"></span></header>
+<main id="m"><p id="s">Loading paper…</p></main>
+<script>
+const k = new URLSearchParams(location.search).get('p');
+const s = document.getElementById('s');
+document.addEventListener('contextmenu', e => e.preventDefault());
+if (!/^[a-z0-9-]+$/.test(k || '')) s.textContent = 'Paper not found.';
+else fetch('/paper-' + k + '.json')
+  .then(r => { if (!r.ok) throw 0; return r.json(); })
+  .then(pages => {
+    s.remove();
+    document.getElementById('n').textContent = pages.length + ' pages';
+    pages.forEach((d, i) => {
+      const img = new Image();
+      img.loading = 'lazy';
+      img.alt = 'Page ' + (i + 1);
+      img.src = 'data:image/jpeg;base64,' + d;
+      document.getElementById('m').appendChild(img);
+    });
+  })
+  .catch(() => { s.textContent = 'Could not load this paper.'; });
+</script></body></html>
