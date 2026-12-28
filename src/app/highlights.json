@@ -1,0 +1,46 @@
+{
+  "featured": [
+    {
+      "label": "Latest research",
+      "title": "Financial Statement Analysis of Aena",
+      "link": "/publications#financial-statement-analysis-of-aena"
+    },
+    {
+      "label": "Watch",
+      "title": "Graduating with First Class Honours",
+      "link": "/publications#stories"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "SAP: Introducing the Consumer Products Industry",
+      "issuer": "SAP",
+      "date": "April 2026",
+      "link": ""
+    },
+    {
+      "name": "Una Europa Virtual Exchange for Sustainability (UNAVEX)",
+      "issuer": "University of Helsinki",
+      "date": "December 2025",
+      "link": ""
+    },
+    {
+      "name": "Imari Financial Modelling",
+      "issuer": "Invhestia Africa",
+      "date": "November 2025",
+      "link": ""
+    },
+    {
+      "name": "Data Analysis Using Excel",
+      "issuer": "Ajira Digital Program",
+      "date": "August 2025",
+      "link": ""
+    },
+    {
+      "name": "CFI Corporate Finance Foundations Professional Certificate",
+      "issuer": "Corporate Finance Institute",
+      "date": "January 2025",
+      "link": ""
+    }
+  ]
+}
